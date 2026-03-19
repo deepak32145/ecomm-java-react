@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/ecommerce}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-me-in-prod}
+    expiration-ms: 3600000
+
+logging:
+  level:
+    root: INFO
+    com.example.ecommerce: DEBUG
